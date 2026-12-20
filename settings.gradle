@@ -4,7 +4,7 @@ pluginManagement {
         mavenCentral()
         maven {
             name = 'MinecraftForge'
-            url = 'https://minecraftforge.net'
+            url = uri('https://maven.' + 'minecraftforge.net/')
         }
     }
     resolutionStrategy {
