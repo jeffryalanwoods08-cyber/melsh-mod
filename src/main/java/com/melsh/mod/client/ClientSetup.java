@@ -23,7 +23,7 @@ public class ClientSetup {
                         context, new MelshModel<>(context.bakeLayer(MelshModel.LAYER_LOCATION)), 0.7F) {
                     @Override
                     public ResourceLocation getTextureLocation(MelshEntity entity) {
-                        return new ResourceLocation(MelshMod.MODID, "textures/entity/melsh.png");
+                        return new ResourceLocation(MelshMod.MODID, "textures/entity/11720.png");
                     }
                 });
     }
